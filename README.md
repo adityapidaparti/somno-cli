@@ -1,3 +1,5 @@
+> **Archived:** `somno` has moved to **[adityapidaparti/cli-toolbox](https://github.com/adityapidaparti/cli-toolbox)** (`crates/somno`).
+
 # somno
 
 Read your [Oura](https://ouraring.com) and [Eight Sleep](https://www.eightsleep.com)
